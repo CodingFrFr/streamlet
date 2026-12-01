@@ -1,0 +1,6 @@
+bcrypt
+fastapi
+httpx2
+pydantic
+uvicorn
+pyngrok
